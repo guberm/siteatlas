@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Complex widgets fixture</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Complex widgets</h1>
+  <p>These are div-based widgets without ARIA roles.</p>
+  <div class="tabs" id="tabs">
+    <div class="tab active" data-panel="one">First tab</div>
+    <div class="tab" data-panel="two">Second tab</div>
+    <div class="tab" data-panel="three">Third tab</div>
+  </div>
+  <div id="panel-one" class="tab-panel active">First panel content.</div>
+  <div id="panel-two" class="tab-panel" hidden>Second panel content.</div>
+  <div id="panel-three" class="tab-panel" hidden>Third panel content.</div>
+  <div id="accordion-toggle" class="widget">Toggle accordion</div>
+  <div id="accordion-panel" hidden>Accordion panel content.</div>
+  <div id="carousel-next" class="widget">Next slide</div>
+  <p id="carousel-slide">Slide one</p>
+  <p><a href="index.html">Back to home</a></p>
+  <script src="widgets.js"></script>
+</body>
+</html>
