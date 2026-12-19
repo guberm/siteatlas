@@ -122,25 +122,25 @@ site and your machine can handle the extra browser work.
 
 ```text
 siteatlas-output/
-├── atlas.json
-├── report.md
-├── report.html
-├── pages/
-│   └── 001-home-<hash>/
-│       ├── page.json
-│       ├── page.html
-│       ├── page.txt
-│       ├── desktop.png
-│       ├── mobile-390x844.png
-│       ├── probe.json
-│       ├── canvas/
-│       │   └── canvas-00-frame-00.png
-│       ├── video/
-│       │   └── video-00.png
-│       ├── interactions/
-│       │   └── interaction-00.png
-│       └── page.webm                 # only with --record-video
-└── videos/                            # Playwright recording source area
+|-- atlas.json
+|-- report.md
+|-- report.html
+|-- pages/
+|   `-- 001-home-<hash>/
+|       |-- page.json
+|       |-- page.html
+|       |-- page.txt
+|       |-- desktop.png
+|       |-- mobile-390x844.png
+|       |-- probe.json
+|       |-- canvas/
+|       |   `-- canvas-00-frame-00.png
+|       |-- video/
+|       |   `-- video-00.png
+|       |-- interactions/
+|       |   `-- interaction-00.png
+|       `-- page.webm              # only with --record-video
+`-- videos/                       # Playwright recording source area
 ```
 
 `atlas.json` is the machine-readable index. Each `page.json` is the detailed
@@ -292,13 +292,13 @@ report, canvas, video, listener, and interaction artifacts.
 
 ```text
 siteatlas/
-├── cli.py             command-line interface
-├── crawler.py         breadth-first crawler and evidence writer
-├── browser_probe.py    init script, DOM evaluation, runtime capture
-├── report.py           Markdown and HTML reports
-├── models.py           typed options and result models
-├── utils.py            URL, filesystem, JSON, and text helpers
-└── mcp_server.py       optional stdio MCP server
+|-- cli.py             command-line interface
+|-- crawler.py         breadth-first crawler and evidence writer
+|-- browser_probe.py    init script, DOM evaluation, runtime capture
+|-- report.py           Markdown and HTML reports
+|-- models.py           typed options and result models
+|-- utils.py            URL, filesystem, JSON, and text helpers
+`-- mcp_server.py       optional stdio MCP server
 ```
 
 ## License
