@@ -11,6 +11,22 @@ It is built for engineers and AI agents who need a rich, reproducible view of a
 site before rebuilding, testing, or reviewing it. It is not a login bypass and it
 does not claim to recreate server-side application logic.
 
+## Architecture: from URL to evidence
+
+```mermaid
+flowchart TD
+    CLI["CLI: crawl or probe"] --> Engine["CrawlEngine: bounded capture"]
+    MCP["MCP: crawl_site or probe_page"] --> Engine
+    Engine --> Browser["Playwright + runtime probe"]
+    Browser --> Evidence["atlas.json + pages/"]
+    Evidence --> Reports["HTML and Markdown reports"]
+```
+
+Explore the five stages in the [interactive architecture walkthrough](docs/siteatlas-evidence-map.html).
+Download the HTML file from GitHub and open it locally in a browser to expand
+each stage and follow links to the source. The walkthrough works offline and
+does not require running SiteAtlas.
+
 ## What it captures
 
 - Breadth-first crawl from one start URL, with `max-depth`, `max-pages`, same
